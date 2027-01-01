@@ -23,7 +23,7 @@ gui = ["dep:minifb"]
 
 [dependencies]
 png = "0.18"
-minifb = { version = "0.28", optional = true }
+minifb = { version = "0.29", optional = true }
 
 [[bin]]
 name = "osview-rs"
